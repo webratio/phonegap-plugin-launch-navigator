@@ -340,7 +340,7 @@ common._supportsDestName = common.supportsDestName;
 /************
  * Bootstrap
  ************/
-discoverSupportedApps(); // app startup
+document.addEventListener('deviceready', discoverSupportedApps); // app startup
 document.addEventListener('resume', discoverSupportedApps, false); // resume from background
 
 
