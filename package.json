@@ -28,5 +28,11 @@
         "navigation",
         "navigator"
     ],
-    "types": "./uk.co.workingedge.phonegap.plugin.launchnavigator.d.ts"
+    "types": "./uk.co.workingedge.phonegap.plugin.launchnavigator.d.ts"	,
+    "devDependencies": {
+        "@wrtools/license-checker": "^1.2.0"
+    },
+    "scripts": {
+        "prepack": "npx wr-license-checker"
+    }
 }
